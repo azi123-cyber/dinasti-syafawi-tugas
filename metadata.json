@@ -1,0 +1,6 @@
+{
+  "name": "Dinasti Syafawi — Sejarah Interaktif 1501–1736",
+  "description": "Eksplorasi sejarah interaktif Dinasti Syafawi Persia (1501–1736) dengan navigasi linimasa berbasis scroll, motion graphics arsitektur Isfahan, dan kuis edukatif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
